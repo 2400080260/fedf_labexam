@@ -1,8 +1,5 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
-
-// Set base to your GitHub Pages repo path so built assets load correctly
-export default defineConfig({
-  base: '/fedf_labexam/',
-  plugins: [react()]
-})
+// Using a minimal CommonJS config to set the base path for GitHub Pages.
+// Avoid importing ESM-only plugins which can break builds in some Node setups.
+module.exports = {
+  base: '/fedf_labexam/'
+}
